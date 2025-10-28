@@ -1,0 +1,40 @@
+pandas
+torch
+sentence-transformers
+faiss-cpu
+beautifulsoup4
+requests
+tqdm
+flask
+flask-cors
+
+# 1. pandas
+# Used for handling datasets — reading and writing CSV files (like trusted_sources.csv), cleaning columns, grouping rows by id, etc.
+
+# 2. torch
+# A deep learning framework used by sentence-transformers.
+# It powers LaBSE fine-tuning, manages tensors, and runs CosineSimilarityLoss during training
+
+# 3. sentence-transformers
+# High-level library built on PyTorch for embedding sentences into numeric vectors using models like LaBSE, XLM-R, MiniLM, etc.
+
+#4. faiss-cpu
+#Facebook AI Similarity Search — library for fast vector search and similarity matching.
+#Used for finding the most similar claims in your trusted dataset quickly.
+
+#5. beautifulsoup4
+#Library for web scraping — extracts data (title, paragraphs, verdict) from HTML pages of sites like FactCheck.lk or AltNews.
+
+#6. requests
+#Used to send HTTP requests to web pages when scraping.
+#It fetches the HTML content before BeautifulSoup parses it.
+
+#7. tqdm
+#Provides progress bars — helps visualize progress during scraping, fine-tuning, or encoding embeddings
+
+#8. flask
+#Lightweight web framework for creating REST APIs.
+#Used to expose endpoints like /check-claim and /health so your model can be accessed by a frontend or other systems.
+
+#9. flask-cors
+#Cross-Origin Resource Sharing (CORS) support for Flask — allows frontend apps (like React) hosted on another domain to communicate with your Flask API.
